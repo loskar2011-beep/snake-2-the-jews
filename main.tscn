@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://cn46q0b5u8cm1"]
+
+[ext_resource type="Script" uid="uid://cg7oyuyv3nh3v" path="res://Main.cs" id="1_ig7tw"]
+[ext_resource type="Texture2D" uid="uid://hef2qtd2dg7o" path="res://bonie mazur.jpg" id="2_0xm2m"]
+[ext_resource type="Texture2D" uid="uid://1b1wutf84urq" path="res://kawai dawid.jpeg" id="3_lquwl"]
+[ext_resource type="Texture2D" uid="uid://44ulsmf7uxjt" path="res://dawid z klisiem.jpg" id="4_7mycd"]
+[ext_resource type="Texture2D" uid="uid://gpvokk5vs36t" path="res://1000021631.jpg" id="5_272bh"]
+
+[node name="Main" type="Node2D" unique_id=1651720621]
+script = ExtResource("1_ig7tw")
+Background = ExtResource("2_0xm2m")
+AppleTexture = ExtResource("3_lquwl")
+SnakeHeadTexture = ExtResource("4_7mycd")
+SnakeBodyTexture = ExtResource("5_272bh")
+
+[node name="MoveTimer" type="Timer" parent="." unique_id=609402885]
+wait_time = 0.15
+autostart = true
